@@ -109,7 +109,7 @@
 //                 background:'linear-gradient(135deg, #afcaee 0%, #8e6df0 55%, #6e0ebd 100%)',
 //                 WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
 //               }}>
-//                 Margreett
+//                 Margreet
 //               </span>
 
 //               <span style={{
@@ -357,7 +357,6 @@
 //     </section>
 //   )
 // }
-
 import { useEffect, useRef } from 'react'
 import { T } from '../theme'
 
