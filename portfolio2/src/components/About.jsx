@@ -114,7 +114,7 @@ export default function About({ isDark }) {
 
             <div className="reveal reveal-delay-2">
               <a
-               href="/Margreet_Emil_CV__1_.pdf"
+               href="/Margreet Emil CV (1).pdf"
 download="Margreet_Emil_CV.pdf"
                 target="_blank"
                 rel="noreferrer"

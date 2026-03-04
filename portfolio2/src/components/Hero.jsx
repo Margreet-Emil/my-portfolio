@@ -103,28 +103,13 @@ export default function Hero({ isDark }) {
               }}>
                 Hello, I'm
                 </span>
-      {/* <span style={{
-  display: 'block',
-  background: isDark
-    ? 'linear-gradient(135deg, #e2e8f0 0%, #a78bfa 55%, #38bdf8 100%)'
-    : 'linear-gradient(135deg, #1e1b4b 0%, #7c3aed 55%, #4f46e5 100%)',
-  WebkitBackgroundClip: 'text',
-  WebkitTextFillColor: 'transparent',
-  backgroundClip: 'text',
-  // الـ transition هنا هو اللي ممكن يسبب الاختفاء، فمن الأفضل إلغاؤه لهذا الجزء
-  transition: 'none', 
-  // إضافة visibility تضمن إن العنصر ميتأثرش بأي global CSS بيمسح النص
-  visibility: 'visible',
-  opacity: 1
-}}>
-  Margreet
-</span> */}
+   
  <span style={{
                 display: 'block',
                 background:'linear-gradient(135deg, #afcaee 0%, #8e6df0 55%, #6e0ebd 100%)',
                 WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text',
               }}>
-                Margreet
+                Margreett
               </span>
 
               <span style={{
