@@ -20,12 +20,32 @@ const projects = [
     bg: 'linear-gradient(135deg,#0d1f3c,#0a3040)',
     link: 'https://margreet-emil.github.io/Store-project/',
   },
+  {
+    title: 'Doggly Landing Page',
+    desc: 'High-conversion Google Ads landing page for a dog training academy in Cairo — built for speed, clarity, and lead capture.',
+    tags: ['HTML', 'CSS', 'JS'],
+    cat: 'landing',
+    emoji: '🐾',
+    bg: 'linear-gradient(135deg,#0f1f0a,#1a3a10)',
+    link: 'https://margreet-emil.github.io/doggly-page/',
+  },
+  {
+    title: 'Nour — Content Creator Portfolio',
+    desc: 'Editorial portfolio for a content creator & account manager, featuring warm aesthetics, client work showcase, and a downloadable resume.',
+    tags: ['HTML', 'CSS', 'JS'],
+    cat: 'portfolio',
+    emoji: '✨',
+    bg: 'linear-gradient(135deg,#2a1a0e,#4a2e1a)',
+    link: 'https://margreet-emil.github.io/nour-portfolio/',
+  },
 ]
 
 const filters = [
   { label: 'All',        value: 'all'       },
   { label: 'SaaS',       value: 'saas'      },
   { label: 'E-Commerce', value: 'ecommerce' },
+  { label: 'Landing',    value: 'landing'   },
+  { label: 'Portfolio',  value: 'portfolio' },
 ]
 
 export default function Projects({ isDark }) {
