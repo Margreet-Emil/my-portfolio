@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { T } from '../theme'
 
 const links = [
-  { icon: '✉',  label: 'margreetmrmr67@gmail.com',         href: 'mailto:margreetmrmr67@gmail.com' },
+   { icon: '✉',  label: 'margreetemil73@gmail.com',         href: 'mailto:margreetemil73@gmail.com' },
   { icon: 'in', label: 'linkedin.com/in/margreet-emil',     href: 'https://www.linkedin.com/in/margreet-emil-0054682a3/' },
   { icon: '<>', label: 'github.com/Margreet-Emil',          href: 'https://github.com/Margreet-Emil' },
   { icon: '📞', label: '01203119828',                       href: 'https://wa.me/201203119828' },
