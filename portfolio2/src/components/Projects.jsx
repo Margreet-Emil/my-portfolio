@@ -1,7 +1,19 @@
 import { useState } from 'react'
 import { T } from '../theme'
 
+const BASE = import.meta.env.BASE_URL
+
 const projects = [
+  {
+    title: 'TADWEERK',
+    desc: 'Smart waste collection platform in Egypt: request a pickup, get it approved, earn coins per kilo and shop recycled products.',
+    tags: ['ASP.NET Core MVC', 'EF Core', 'SQL Server', 'HTML', 'CSS', 'JS'],
+    cat: 'saas',
+    emoji: '♻️',
+    bg: 'linear-gradient(135deg,#0f2510,#1b5e20)',
+    img: `${BASE}tadweerk.png`,
+    link: 'http://tadweerk.runasp.net/',
+  },
   {
     title: 'Coffee Spot',
     desc: 'A cozy coffee shop discovery app. Find the best local spots, browse menus, and save your favorites.',
@@ -9,6 +21,7 @@ const projects = [
     cat: 'saas',
     emoji: '☕',
     bg: 'linear-gradient(135deg,#2b1300,#4a2000)',
+    img: `${BASE}coffee.png`,
     link: 'https://margreet-emil.github.io/Coffee-project/',
   },
   {
@@ -18,6 +31,7 @@ const projects = [
     cat: 'ecommerce',
     emoji: '🛍️',
     bg: 'linear-gradient(135deg,#0d1f3c,#0a3040)',
+    img: `${BASE}ecommerce.png`,
     link: 'https://margreet-emil.github.io/Store-project/',
   },
   {
@@ -27,6 +41,7 @@ const projects = [
     cat: 'landing',
     emoji: '🐾',
     bg: 'linear-gradient(135deg,#0f1f0a,#1a3a10)',
+    img: `${BASE}doggly.png`,
     link: 'https://margreet-emil.github.io/doggly-page/',
   },
   {
@@ -36,6 +51,7 @@ const projects = [
     cat: 'portfolio',
     emoji: '✨',
     bg: 'linear-gradient(135deg,#2a1a0e,#4a2e1a)',
+    img: `${BASE}nour.png`,
     link: 'https://margreet-emil.github.io/nour-portfolio/',
   },
 ]
@@ -184,11 +200,13 @@ export default function Projects({ isDark }) {
               <div key={p.title} className="proj-card" onClick={() => setSelected(p)}>
                 <div style={{
                   height: 185, position: 'relative',
-                  background: p.bg,
+                  background: p.img ? '#000' : p.bg,
                   display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden',
                 }}>
                   <div style={{ position: 'absolute', inset: 0, backgroundImage: 'repeating-linear-gradient(45deg,transparent,transparent 10px,rgba(255,255,255,0.018) 10px,rgba(255,255,255,0.018) 11px)' }} />
-                  <div style={{ fontSize: '3.2rem', opacity: 0.22, position: 'relative', zIndex: 1 }}>{p.emoji}</div>
+                  {p.img
+                    ? <img src={p.img} alt={p.title} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', opacity: 0.85 }} />
+                    : <div style={{ fontSize: '3.2rem', opacity: 0.22, position: 'relative', zIndex: 1 }}>{p.emoji}</div>}
                   <span style={{
                     position: 'absolute', top: 12, left: 12, zIndex: 2,
                     fontSize: '0.65rem', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase',
@@ -243,12 +261,14 @@ export default function Projects({ isDark }) {
           >
             <div style={{
               height: 200, position: 'relative',
-              background: selected.bg,
+              background: selected.img ? '#000' : selected.bg,
               display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden',
             }}>
               <div style={{ position: 'absolute', inset: 0, backgroundImage: 'repeating-linear-gradient(45deg,transparent,transparent 10px,rgba(255,255,255,0.018) 10px,rgba(255,255,255,0.018) 11px)' }} />
-              <div style={{ fontSize: '5rem', position: 'relative', zIndex: 1 }}>{selected.emoji}</div>
-              <button className="close-btn" onClick={() => setSelected(null)}>✕</button>
+              {selected.img
+                ? <img src={selected.img} alt={selected.title} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top', opacity: 0.9 }} />
+                : <div style={{ fontSize: '5rem', position: 'relative', zIndex: 1 }}>{selected.emoji}</div>}
+              <button className="close-btn" style={{ zIndex: 2 }} onClick={() => setSelected(null)}>✕</button>
             </div>
 
             <div style={{ padding: '1.8rem 2rem 2rem' }}>

@@ -360,7 +360,7 @@
 import { useEffect, useRef } from 'react'
 import { T } from '../theme'
 
-const roles = ['Full-Stack Developer', 'Front-End Developer',  '.NET Developer']
+const roles = ['Full-Stack Developer', 'Front-End Developer', 'React Specialist', '.NET Developer']
 
 const techStack = [
   { name: 'React',      color: '#61dafb' },

@@ -26,7 +26,7 @@ export default function About({ isDark }) {
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
               }}>
                 <img
-                  src="/me.jpeg"
+                  src={`${import.meta.env.BASE_URL}me.jpeg`}
                   alt="Margreet Emil"
                   style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
                   onError={e => { e.target.style.display = 'none' }}
@@ -114,7 +114,7 @@ export default function About({ isDark }) {
 
             <div className="reveal reveal-delay-2">
               <a
-               href="/Margreet Emil CV (1).pdf"
+               href={`${import.meta.env.BASE_URL}Margreet Emil CV (1).pdf`}
 download="Margreet_Emil_CV.pdf"
                 target="_blank"
                 rel="noreferrer"
